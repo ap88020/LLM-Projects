@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-openai
+langchain-groq
+mistralai
+python-dotenv
+langchain-mistralais
+langchain-huggingface
+huggingface_hub
+sentence-transformers
+torch
+langchain-huggingface
